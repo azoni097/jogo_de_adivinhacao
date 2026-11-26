@@ -6,6 +6,9 @@
 
 </div>
 
+> [!NOTE]
+> 🚧 Este projeto ainda está em andamento e está sujeito a alterações.
+
 ## 📖 Sobre o projeto
 
 O **Jogo de Adivinhação** é uma aplicação de console em que o computador sorteia um número secreto e o jogador precisa descobri-lo em um número limitado de tentativas, recebendo dicas de "maior" ou "menor" a cada palpite.
