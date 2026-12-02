@@ -71,21 +71,6 @@ Execute o projeto no **IntelliJ IDEA**, **Eclipse** ou **VS Code** (com o *Exten
 
 ---
 
-## 🗺 Roadmap
-
-- [x] Jogo funcional no console
-- [x] Uso de `Scanner` e `ArrayList`
-- [x] Código modularizado
-- [x] Primeiros conceitos de POO
-- [x] Níveis de dificuldade (fácil, médio, difícil)
-- [ ] Sistema de pontuação e ranking
-- [ ] Salvar histórico de partidas em arquivo
-- [ ] Aplicar herança e polimorfismo (ex.: diferentes modos de jogo)
-- [ ] Tratamento de exceções personalizado
-- [ ] Interface gráfica (Swing ou JavaFX)
-
----
-
 ## 👨‍💻 Autor
 
 **Vitória Azoni Amaral**
